@@ -1,12 +1,12 @@
 const CACHE_NAME = 'tbs-lyrics-finder-cache-v1';
 
 const FILES_TO_CACHE = [
-    '/',
-    '/index.html',  
-    '/style.css',
-    '/script.js',
-    '/songs.json',
-    '/manifest.json'
+    './',
+    './index.html',  
+    './style.css',
+    './script.js',
+    './songs.json',
+    './manifest.json'
 ];
 
 self.addEventListener('install', event => {
