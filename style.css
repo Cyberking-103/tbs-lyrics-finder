@@ -1,0 +1,107 @@
+/* Allgemeines */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #101014;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* Hauptcontainer */
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 100px auto;
+    text-align: center;
+}
+
+/* Überschrift */
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #9999aa;
+    margin-bottom: 45px;
+}
+
+/* Suchbereich */
+
+.search-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input {
+    padding: 17px;
+    border: 1px solid #33333f;
+    border-radius: 12px;
+    background: #1c1c24;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #ff008c;
+}
+
+button {
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    background: #116600;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #043100;
+}
+
+/* Ergebnisse */
+
+#results {
+    margin-top: 35px;
+}
+
+.placeholder {
+    color: #777785;
+}
+
+/* Footer */
+
+footer {
+    margin-top: 100px;
+    color: #666675;
+    font-size: 13px;
+}
+
+footer p {
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    color: #888;
+    opacity: 0.3;
+}
+/* Handy */
+
+@media (max-width: 600px) {
+    .container {
+        margin-top: 65px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+}
