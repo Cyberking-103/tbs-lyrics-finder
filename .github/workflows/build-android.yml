@@ -30,6 +30,7 @@ jobs:
         run: |
           npm init -y
           npm install @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
+          npm install --save-dev @capacitor/assets
 
       - name: Prepare app files
         run: |
@@ -53,6 +54,9 @@ jobs:
 
       - name: Add Android platform
         run: npx cap add android
+
+      - name: Generate App Icon
+        run: npx capacitor-assets generate --android
 
       - name: Sync Android project
         run: npx cap sync android
