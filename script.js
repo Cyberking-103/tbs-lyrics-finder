@@ -19,10 +19,13 @@ fetch("songs.json")
             return;
         }
 
-        const foundSongs = songs.filter(song => {
-            const lyrics = song.lyrics.join(" ").toLowerCase();
-            return lyrics.includes(query);
-        });
+        const searchTerm = searchInput.value.trim().toLowerCase();
+        const foundSongs = searchTerm === "das weiße album"
+            ? songs.filter(song => song.album.toLowerCase() === "das weiße album")
+            : songs.filter(song => {
+                const lyrics = song.lyrics.join(" ").toLowerCase();
+                return lyrics.includes(searchTerm);
+            });
         
         results.innerHTML = "";
 
@@ -30,7 +33,7 @@ fetch("songs.json")
             results.textContent = "Keine Ergebnisse gefunden.";
             return;
         }
-
+         
         foundSongs.forEach(song => {
             const result = document.createElement("div");
 
@@ -55,3 +58,5 @@ fetch("songs.json")
                 .catch(error => console.error("Service Worker registration failed:", error));
         });
     }
+
+// Hey TBS fan! gib "das weiße album" ein um alle Lieder aus dem Album zu sehen!
