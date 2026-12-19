@@ -6,8 +6,8 @@
 
 body {
     margin: 0;
-    background: #101014;
-    color: white;
+    background: #360012;
+    color: rgb(255, 255, 255);
     font-family: Arial, sans-serif;
 }
 
@@ -23,13 +23,15 @@ body {
 /* Überschrift */
 
 header h1 {
-    font-size: 38px;
+    font-size: 67px;
     margin-bottom: 5px;
+    color: #b4a200;
+    font-family: 'Courier New', Courier, monospace;
 }
 
 header p {
-    color: #9999aa;
-    margin-bottom: 45px;
+    color: #0000ff;
+    margin-bottom: 50px;
 }
 
 /* Suchbereich */
@@ -37,16 +39,16 @@ header p {
 .search-section {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 20px;
 }
 
 input {
-    padding: 17px;
-    border: 1px solid #33333f;
+    padding: 25px;
+    border: 3px solid #33333f;
     border-radius: 12px;
-    background: #1c1c24;
-    color: white;
-    font-size: 16px;
+    background: #010044;
+    color: rgb(255, 255, 255);
+    font-size: 30px;
     outline: none;
 }
 
@@ -55,44 +57,63 @@ input:focus {
 }
 
 button {
-    padding: 16px;
-    border: none;
+    padding: 20px;
+    border: 3px solid #423c00;
     border-radius: 12px;
-    background: #116600;
+    background: #b4a200;
     color: rgb(255, 255, 255);
-    font-size: 16px;
+    font-size: 20px;
     font-weight: bold;
-    cursor: pointer;
+    cursor:pointer;
 }
 
 button:hover {
-    background: #043100;
+    background: #887a00;
 }
 
 /* Ergebnisse */
 
 #results {
-    margin-top: 35px;
+    margin-top: 50px;
 }
 
 .placeholder {
-    color: #777785;
+    color: #ffc69f;
+}
+
+.album-box {
+    display: inline-block;
+    background-color: #887a00;
+    color: #ffffff;
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.song-card {
+    background-color: #8a002e;
+    border: 2px solid #887a00;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 15px;
+    max-width: 750px;
+    text-align: center;
 }
 
 /* Footer */
 
 footer {
-    margin-top: 100px;
-    color: #666675;
+    margin-top: 150px;
+    color: #eeff00;
     font-size: 13px;
 }
 
 footer p {
     text-align: center;
     padding: 15px;
-    font-size: 12px;
-    color: #888;
-    opacity: 0.3;
+    font-size: 14px;
+    color: #ffffff;
+    opacity: 0.5;
 }
 /* Handy */
 

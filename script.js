@@ -20,13 +20,22 @@ fetch("songs.json")
         }
 
         const searchTerm = searchInput.value.trim().toLowerCase();
-        const foundSongs = searchTerm === "das weiße album"
-            ? songs.filter(song => song.album.toLowerCase() === "das weiße album")
-            : songs.filter(song => {
-                const lyrics = song.lyrics.join(" ").toLowerCase();
-                return lyrics.includes(searchTerm);
-            });
+
+       const foundSongs = songs.filter(song => {
+        const album = song.album.toLowerCase();
+
+        if (searchTerm === "das weiße album") {
+            return album === "das weiße album";
+        }
+
+        if (searchTerm === "das schwarze album") {
+            return album === "das schwarze album";
+        }
         
+        const lyrics = song.lyrics.join(" ").toLowerCase();
+            return lyrics.includes(searchTerm);
+       });
+
         results.innerHTML = "";
 
         if (foundSongs.length === 0) {
@@ -36,15 +45,22 @@ fetch("songs.json")
          
         foundSongs.forEach(song => {
             const result = document.createElement("div");
+            result.classList.add("song-card");
 
             const title = document.createElement("h2");
             title.textContent = song.title;
 
             const info = document.createElement("p");
-            info.textContent = song.artist + " - " + song.album + " - " + song.year;
+            info.textContent = song.artist + " - " + song.year;
+
+            const album = document.createElement("span");
+            album.textContent = song.album;
+            album.classList.add("album-box");
 
             result.appendChild(title);
             result.appendChild(info);
+            result.appendChild(album);
+
             results.appendChild(result);
         });
     }
